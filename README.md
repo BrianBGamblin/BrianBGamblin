@@ -10,6 +10,10 @@ A curious little creature comes to live on your desktop. It potters about while 
 
 **[My Mysterious Creature on Steam](https://store.steampowered.com/app/4937300/)** (Windows)
 
+**New:** the latest update gave the creature its own food truck, where it cooks for visitors who pay in pretty rocks.
+
+**80% off in the Steam Winter Sale, December 17 to January 4.**
+
 ## Dreamcast ports
 
 Free fan projects. Each one builds a disc on your own PC from your own copy of the game; no game data is included.
