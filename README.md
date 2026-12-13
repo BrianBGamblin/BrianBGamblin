@@ -17,7 +17,3 @@ Free fan projects. Each one builds a disc on your own PC from your own copy of t
 - **[Diablo and Hellfire](https://github.com/BrianBGamblin/devilutionx-dreamcast-ultimate)**: an unofficial DevilutionX edition with 3-player local co-op and Broadband Adapter play.
 - **[Resident Evil](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)**: the 1996 original on the Dreamcast.
 - **[Golden Axe: The Revenge of Death Adder](https://github.com/BrianBGamblin/golden-axe-revenge-of-death-adder-dreamcast)**: the 1992 arcade game.
-
-## Like what I do?
-
-The ports are free and will stay free. If you'd like to support my work, My Mysterious Creature is the way: buying it, wishlisting it, or telling a friend all help.
